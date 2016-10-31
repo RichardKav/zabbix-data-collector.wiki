@@ -2,7 +2,7 @@
 
 The Zabbix data collector is a set of scripts that are designed to take data directly from Zabbix and write it to disk. The scripts query the Zabbix database to gather information after an experiment has run.
 
-The metrics that are logged to disk can be any reported to the Zabbix server. A list of standard metrics provided by a Zabbix agents can be found in the [Zabbix online manual](https://www.zabbix.com/documentation/3.2/manual/config/items/itemtypes/zabbix_agent).
+The metrics that are logged to disk can be any reported to the Zabbix server. A list of standard metrics provided by a Zabbix agents can be found in the [Zabbix online manual](https://www.zabbix.com/documentation/3.4/manual/config/items/itemtypes/zabbix_agent).
 
 # Usage of the Zabbix Data Collector
 
@@ -13,7 +13,7 @@ database=zabbix
 password=mypassword
 hostname=10.10.0.1
 
-Its usage is as follows: ./zabbix_data_collector.sh \<Hostname\> \<Metric\> \<Start_time_unix_time\> <end_time_unix_time>
+Its usage is as follows: ./zabbix_data_collector.sh \<Hostname\> \<Metric\> \<Start_time_unix_time\> \<end_time_unix_time\>
 
 An example of this is: ./zabbix_data_collector.sh testnode1 power 1439337600 1439373722
 
